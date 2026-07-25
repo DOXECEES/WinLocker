@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WinLocker/WinLocker.vcxproj" Id="98d6641b-7f69-459a-baae-97ac1cbd83fe" />
+</Solution>
